@@ -1,5 +1,11 @@
-img/uvod.jpg – None – cc0 – https://www.rawpixel.com/image/6040399/photo-image-public-domain-house-person
-img/koupelna.jpg – None – cc0 – https://www.rawpixel.com/image/6019082/photo-image-public-domain-house-room
-img/rekonstrukce.jpg – None – cc0 – https://www.rawpixel.com/image/3299278/free-photo-image-construction-interior-abandoned-building
-img/novostavba.jpg – None – cc0 – https://www.rawpixel.com/image/6018452/construction-image-free-public-domain-cc0-photo
-img/strecha.jpg – None – cc0 – https://www.rawpixel.com/image/5927366/roof-tiles-free-public-domain-cc0-photo
+uvod.jpg – https://www.pexels.com/photo/29181494/ (Pexels License)
+koupelna.jpg – https://www.pexels.com/photo/6436770/ (Pexels License)
+rekonstrukce.jpg – https://www.pexels.com/photo/5493665/ (Pexels License)
+novostavba.jpg – https://www.pexels.com/photo/39576102/ (Pexels License)
+strecha.jpg – https://www.pexels.com/photo/31771166/ (Pexels License)
+clanek-dlazba.jpg – https://www.pexels.com/photo/11806482/ (Pexels License)
+clanek-omitka.jpg – https://www.pexels.com/photo/6474127/ (Pexels License)
+clanek-fasada.jpg – https://www.pexels.com/photo/31762405/ (Pexels License)
+mramor.jpg – https://www.pexels.com/photo/36777906/ (Pexels License)
+dvojumyvadlo.jpg – https://www.pexels.com/photo/11701114/ (Pexels License)
+walkin.jpg – https://www.pexels.com/photo/19227244/ (Pexels License)
